@@ -1,177 +1,83 @@
 
-# Week 15: Final Project Studio, Presentations, and Site Polish
+# Week 15: CollectionBuilder — Advanced Customization and Final Project Studio
 
-## Summary
+Our final class meeting will be devoted primarily to completing, refining, and evaluating your digital collections. We will explore a few additional customization possibilities and devote substantial time to individual and collaborative work on final projects.
 
-Our final class meeting brings together the work of the semester as we prepare our digital library projects for submission. We will review practical quality assurance procedures, consider how to evaluate a published collection, and discuss lessons learned from developing digital libraries with CollectionBuilder.
+## Topics
 
-Most of our class time will be devoted to collaborative project work, testing, troubleshooting, and consultation with the instructors. You will have an opportunity to address remaining technical problems, refine your collection's content and organization, and prepare your final submission.
+- Additional customization possibilities
+    - Custom CSS: typography, colors, spacing, and other aspects of visual presentation
+    - Incorporating custom fonts
+    - Creating navigation dropdown menus
+    - Customizing the site footer and branding
+    - Further customization of Feature Includes and interactive visualizations
+- Usability and accessibility
+    - Meaningful alternative text for images
+    - Color contrast and legibility
+    - Descriptive headings and link text
+    - Responsive design and mobile devices
+    - Evaluating a digital collection from a visitor's perspective
+- Preparing the final project submission
+    - Project memo and collection URL
+    - Published CollectionBuilder site
+    - Recorded video walkthrough
 
-Your final project consists of three components: a published CollectionBuilder site, an evaluation memo, and a recorded video presentation. All three are due at the end of the semester, according to the deadlines in Canvas. There will be no in-class presentations.
+## Readings and Resources
 
-## Weekly Learning Objectives
+### CollectionBuilder Documentation
 
-By the end of this week, you should be able to:
+- [CollectionBuilder Documentation](https://collectionbuilder.github.io/cb-docs/)
+- [Adding More Features](https://collectionbuilder.github.io/cb-docs/docs/add-more/)
+- [Feature Includes](https://collectionbuilder.github.io/cb-docs/docs/pages/features/)
+- [Feature Includes Bonanza: Examples and Code](https://collectionbuilder.github.io/collectionbuilder-gh/feature_options.html)
 
-- _evaluate_ a published digital collection for completeness, accuracy, usability, and accessibility
-- _identify_ and _correct_ remaining technical, metadata, and content problems
-- _verify_ that collection objects, navigation, discovery features, and contextual information work as intended
-- _explain_ significant decisions about metadata, organization, navigation, and presentation
-- _assess_ CollectionBuilder's strengths and limitations as a platform for institutional digital collections
-- _prepare_ a recorded walkthrough demonstrating the collection's content, metadata, contextual pages, and advanced features
+### Related Resources
 
-## Before Class: Readings, Resources, and Tasks
+- [MDN: CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [Google Fonts](https://fonts.google.com/)
+- [W3C: Easy Checks — A First Review of Web Accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/)
+- [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 
-### Readings and Reference Resources
+## In-Class Activities
 
-There are no new required readings this week.
+### Advanced Customization
 
-Review the [Final Project](assignment_final_project.md) assignment and [rubric](rubric_final_project.md), and consult the [CollectionBuilder documentation](https://collectionbuilder.github.io/cb-docs/) as needed.
+Explore one or more additional customization options appropriate to your collection. You might experiment with custom CSS or fonts, refine an interactive timeline, create a more elaborate navigation menu, or further develop the interpretive pages introduced last week.
 
-### Project Preparation
+These are opportunities to extend your project rather than a set of additional required features.
 
-Come prepared to continue working on your final project.
+### Peer Usability Review
 
-Before class:
+Exchange collection URLs with a classmate and explore each other's published collections from the perspective of a first-time visitor.
 
-- Review your published site and identify remaining problems or improvements.
-- Check that your latest repository changes have been published successfully.
-- Review the final project requirements and rubric.
-- Identify any questions or technical problems you would like to address with the instructors.
-- Consider which collection items, metadata fields, contextual pages, and advanced features you will demonstrate in your recorded video.
-- Begin considering your recommendation about whether the library in the assignment scenario should adopt CollectionBuilder.
+Consider the following questions:
 
-There is no separate discussion post this week.
+- Is the collection's purpose and scope immediately apparent?
+- Can you easily navigate the site and discover collection materials?
+- Are digital objects and their associated metadata presented effectively?
+- Do contextual pages and advanced features contribute to your understanding of the collection?
+- Is the site legible, accessible, and visually coherent?
+- Are there broken links, missing images, or features that do not function as expected?
 
-## In Class
-
-### Final Project Review and Quality Assurance
-
-We will briefly discuss what makes a digital collection ready for publication and use. A successful site build is not sufficient: the collection must also be accurate, understandable, navigable, and useful to its intended audience.
-
-Review your project using the following checklist.
-
-**Metadata and digital objects**
-
-- Does the collection include at least 24 digitized items?
-- Do the digitized objects conform to relevant digitization standards and best practices?
-- Do images, documents, and other digital objects load correctly?
-- Does each item include the appropriate required and optional CollectionBuilder metadata elements?
-- Does the metadata conform to CollectionBuilder specifications and your project's established metadata guidelines?
-- Are additional metadata fields, where used, accurately displayed?
-- Do identifiers, filenames, and paths resolve correctly?
-
-**Navigation and discovery**
-
-- Do navigation links work?
-- Can users browse and search the collection effectively?
-- Do enabled maps, timelines, or other features work correctly?
-- Are item pages understandable and appropriately organized?
-- Can users find their way back to the collection's main pages?
-- Does the collection include at least one advanced feature appropriate to its content and audience?
-
-**Context and interpretation**
-
-- Does the site clearly explain the collection's purpose, scope, and intended audience?
-- Does it include one or more contextual pages beyond the standard CollectionBuilder pages?
-- Do these pages provide useful background and interpretation?
-- Are contextual pages and exhibits connected to relevant collection objects?
-
-**Usability and publication**
-
-- Is the site readable and navigable on different screen sizes?
-- Are images accompanied by appropriate alternative text or descriptions where needed?
-- Are links and interface elements understandable?
-- Does the published site reflect the latest repository changes?
-- Are there remaining template placeholders, broken links, or unfinished pages?
-
-Prioritize problems that prevent users from discovering, accessing, or understanding your collection.
-
-### Evaluation Memo
-
-In addition to your CollectionBuilder site, the final project requires a short evaluation memo addressed to library administrators and senior IT staff.
-
-The memo should assess CollectionBuilder as a potential platform for showcasing digital collections at the small liberal arts college described in the assignment scenario.
-
-Drawing on your experience developing the prototype, consider:
-
-- What are CollectionBuilder's principal strengths?
-- What limitations or challenges did you encounter?
-- What kinds of technical expertise, staff time, and ongoing maintenance might be required?
-- How well does CollectionBuilder support the kinds of collections and services the library might wish to provide?
-- Would you recommend that the library adopt CollectionBuilder? Why or why not?
-
-Your memo must make a recommendation, supported by your experience and observations.
-
-**Length:** No more than two single-spaced pages.
-
-Include a link to your published CollectionBuilder site in the memo.
-
-### Recorded Video Presentation
-
-As part of your final project, prepare a **4–6-minute recorded video presentation** demonstrating your completed CollectionBuilder site.
-
-Your presentation should:
-
-1. Provide a brief overview of the **content, significance, and intended audience** of your collection.
-2. Show one or more collection items and discuss their **metadata**, particularly any additional fields you have used beyond the standard CollectionBuilder fields.
-3. Demonstrate the **contextual pages and exhibits** you created.
-4. Demonstrate **one or more advanced CollectionBuilder features** you implemented.
-5. Discuss significant **challenges, accomplishments, or discoveries** from developing your project.
-
-**Your presentation must not exceed 6 minutes.**
-
-A straightforward screen recording with narration is sufficient. You do not need to prepare slides or produce a professionally edited video.
-
-Post a link to your video in the **Final Project Presentation** discussion in Canvas, following the instructions and deadline in the Final Project assignment. The video is not due during our final class meeting.
+Share specific, actionable feedback with your classmate.
 
 ### Final Project Studio
 
-Most of our class time will be devoted to completing and refining your final project.
+Use the remainder of class to complete your final project, address issues identified during peer review, and prepare your project memo and recorded video walkthrough.
 
-Possible tasks include:
+Take advantage of this opportunity to consult with the instructor, associate instructors, and classmates about technical problems, design decisions, metadata, and other aspects of your project.
 
-- Correcting metadata and digital object problems
-- Resolving broken links or deployment issues
-- Improving navigation and discovery features
-- Revising contextual and interpretive pages
-- Implementing or troubleshooting advanced CollectionBuilder features
-- Addressing accessibility and usability concerns
-- Testing the published site
-- Drafting or revising your evaluation memo
-- Planning or recording your video presentation
-- Reviewing final project requirements and preparing your submission
+## Final Project Submission Checklist
 
-Feel free to work collaboratively during lab time. Help one another troubleshoot problems, share solutions and ideas, and ask classmates to test features or provide feedback on your collections. The instructors will also be available for questions and individual assistance.
+Before submitting your final project, confirm that:
 
-Focus on completing the essential requirements and ensuring that your collection works reliably before undertaking optional enhancements.
+- [ ] Your CollectionBuilder site is published and publicly accessible.
+- [ ] All required digital objects and associated metadata are present.
+- [ ] Your metadata is consistent with your Metadata Application Profile (MAP).
+- [ ] Navigation, discovery features, and digital object displays function correctly.
+- [ ] Your site includes one or more advanced customization features.
+- [ ] Your project memo is complete and includes the URL of your published collection.
+- [ ] Your 4–6-minute recorded video walkthrough is complete and accessible.
+- [ ] You have reviewed the final project assignment and rubric.
 
-## Final Project Submission
-
-Complete and submit all three components of your final project according to the instructions and deadlines in Canvas.
-
-### 1. CollectionBuilder Site
-
-Your published site must:
-
-- Include at least 24 digitized items.
-- Include appropriate metadata conforming to CollectionBuilder specifications and your project's metadata guidelines.
-- Include one or more contextual pages beyond the standard CollectionBuilder pages.
-- Implement at least one advanced CollectionBuilder feature.
-- Be published and accessible online.
-
-### 2. Evaluation Memo
-
-Submit a memo of no more than two single-spaced pages evaluating CollectionBuilder and recommending whether the library in the assignment scenario should adopt it.
-
-**Submit the memo to the Final Project assignment in Canvas. Include a link to your published CollectionBuilder site in the memo.**
-
-### 3. Recorded Video Presentation
-
-Submit a 4–6-minute video presentation demonstrating your collection and discussing its metadata, contextual pages, advanced features, and development experience.
-
-**Post a link to your video in the Final Project Presentation discussion in Canvas.**
-
-Before submitting, verify that your published site is accessible, that your latest changes are visible, and that all required links and materials are included.
-
-Your final project should demonstrate not only the technical skills developed during the semester, but also thoughtful decisions about the selection, description, organization, presentation, and use of digital collections.
+Consult the final project assignment for complete requirements and submission instructions.
